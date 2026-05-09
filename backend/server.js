@@ -17,7 +17,7 @@ connectDB()
 app.use(express.json({limit: '5mb'}))
 app.use(cookieParser());
 
-const allowedOrigins = ['http://localhost:5173', 'http://localhost:5174', 'https://fitness-woad-pi.vercel.app', 'https://fitness-x38l1eevo-katrincls-projects-368c286d.vercel.app']
+const allowedOrigins = ['http://localhost:5173', 'http://localhost:5174', 'https://fitness-en.vercel.app', 'https://fitness-en-server.vercel.app']
 
 app.use(cors({
   origin: allowedOrigins,

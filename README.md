@@ -4,9 +4,9 @@ Web application for a fitness club with a sports nutrition store and an admin pa
 
 ## 🔗 Demo
 
-https://fitness-woad-pi.vercel.app
+https://fitness-en.vercel.app
 
-https://github.com/KatrinCl/fitness
+https://github.com/KatrinCl/fitness-en
 
 ## 📋 Description
 
